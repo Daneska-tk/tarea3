@@ -1,0 +1,27 @@
+body{
+    background-color: yellow;
+}
+.padre{
+    background-color: greenyellow;
+    padding: 5px;
+    display: flex;
+    height: 500px;
+    /*flex-direction: row-reverse;*/
+    /*flex-direction: column-reverse;*/
+    flex-wrap: wrap;
+    /*flex-wrap: wrap-reverse;*/
+    /*justify-content: flex-end;*/
+    /*justify-content: center;*/
+    /*justify-content: space-around;*/
+    justify-content: space-between;
+    /*align-items: center;*/
+    align-items: flex-end;
+}
+.hijo{
+    background-color: azure;
+    margin: 5px;
+    padding: 5px;
+    width: 100px;
+    height: 80px;
+    /*flex-basis: auto;*/
+}
